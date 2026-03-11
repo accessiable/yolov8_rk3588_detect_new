@@ -1,0 +1,79 @@
+Performing C++ SOURCE FILE Test HAVE_MYSQL_OPT_EMBEDDED_CONNECTION failed with the following output:
+Change Dir: /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_89fdb/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_89fdb.dir/build.make CMakeFiles/cmTC_89fdb.dir/build
+gmake[1]: Entering directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_89fdb.dir/src.cxx.o
+/usr/bin/c++ -DHAVE_MYSQL_OPT_EMBEDDED_CONNECTION  -std=gnu++14 -o CMakeFiles/cmTC_89fdb.dir/src.cxx.o -c /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx:1:10: fatal error: mysql.h: No such file or directory
+    1 | #include <mysql.h>
+      |          ^~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_89fdb.dir/build.make:78: CMakeFiles/cmTC_89fdb.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_89fdb/fast] Error 2
+
+
+Source file was:
+#include <mysql.h>
+int main() { int i = MYSQL_OPT_USE_EMBEDDED_CONNECTION; }
+<<<<<<< HEAD
+=======
+Performing C++ SOURCE FILE Test HAVE_MYSQL_OPT_EMBEDDED_CONNECTION failed with the following output:
+Change Dir: /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_7e2c8/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_7e2c8.dir/build.make CMakeFiles/cmTC_7e2c8.dir/build
+gmake[1]: Entering directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_7e2c8.dir/src.cxx.o
+/usr/bin/c++ -DHAVE_MYSQL_OPT_EMBEDDED_CONNECTION  -std=gnu++14 -o CMakeFiles/cmTC_7e2c8.dir/src.cxx.o -c /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx:1:10: fatal error: mysql.h: No such file or directory
+    1 | #include <mysql.h>
+      |          ^~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_7e2c8.dir/build.make:78: CMakeFiles/cmTC_7e2c8.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_7e2c8/fast] Error 2
+
+
+Source file was:
+#include <mysql.h>
+int main() { int i = MYSQL_OPT_USE_EMBEDDED_CONNECTION; }
+Performing C++ SOURCE FILE Test HAVE_MYSQL_OPT_EMBEDDED_CONNECTION failed with the following output:
+Change Dir: /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_8c493/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_8c493.dir/build.make CMakeFiles/cmTC_8c493.dir/build
+gmake[1]: Entering directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_8c493.dir/src.cxx.o
+/usr/bin/c++ -DHAVE_MYSQL_OPT_EMBEDDED_CONNECTION  -std=gnu++14 -o CMakeFiles/cmTC_8c493.dir/src.cxx.o -c /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx:1:10: fatal error: mysql.h: No such file or directory
+    1 | #include <mysql.h>
+      |          ^~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_8c493.dir/build.make:78: CMakeFiles/cmTC_8c493.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_8c493/fast] Error 2
+
+
+Source file was:
+#include <mysql.h>
+int main() { int i = MYSQL_OPT_USE_EMBEDDED_CONNECTION; }
+Performing C++ SOURCE FILE Test HAVE_MYSQL_OPT_EMBEDDED_CONNECTION failed with the following output:
+Change Dir: /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp
+
+Run Build Command(s):/usr/bin/gmake -f Makefile cmTC_2c6c2/fast && /usr/bin/gmake  -f CMakeFiles/cmTC_2c6c2.dir/build.make CMakeFiles/cmTC_2c6c2.dir/build
+gmake[1]: Entering directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+Building CXX object CMakeFiles/cmTC_2c6c2.dir/src.cxx.o
+/usr/bin/c++ -DHAVE_MYSQL_OPT_EMBEDDED_CONNECTION  -std=gnu++14 -o CMakeFiles/cmTC_2c6c2.dir/src.cxx.o -c /home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp/src.cxx:1:10: fatal error: mysql.h: No such file or directory
+    1 | #include <mysql.h>
+      |          ^~~~~~~~~
+compilation terminated.
+gmake[1]: *** [CMakeFiles/cmTC_2c6c2.dir/build.make:78: CMakeFiles/cmTC_2c6c2.dir/src.cxx.o] Error 1
+gmake[1]: Leaving directory '/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/CMakeTmp'
+gmake: *** [Makefile:127: cmTC_2c6c2/fast] Error 2
+
+
+Source file was:
+#include <mysql.h>
+int main() { int i = MYSQL_OPT_USE_EMBEDDED_CONNECTION; }
+>>>>>>> 6891abd (first commit)

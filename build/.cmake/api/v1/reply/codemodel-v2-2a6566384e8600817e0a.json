@@ -1,0 +1,96 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-f5ebdc15457944623624.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.11"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "rk3588-demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "draw_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-draw_lib-Debug-4bd984f18067e13e6057.json",
+					"name" : "draw_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "nn_process::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-nn_process-Debug-0cc81e3c106435f4294e.json",
+					"name" : "nn_process",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "rknn_engine::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-rknn_engine-Debug-919a3097ca79abf896ba.json",
+					"name" : "rknn_engine",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolov8_lib::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolov8_lib-Debug-8361cd9cc3922749592d.json",
+					"name" : "yolov8_lib",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "yolov8_stream_pool::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-yolov8_stream_pool-Debug-18e77d575f5445a80250.json",
+					"name" : "yolov8_stream_pool",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/orangepi/Downloads/yolov8_stream/build",
+		"source" : "/home/orangepi/Downloads/yolov8_stream"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

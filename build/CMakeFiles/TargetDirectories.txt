@@ -1,0 +1,7 @@
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/nn_process.dir
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/rknn_engine.dir
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/yolov8_lib.dir
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/draw_lib.dir
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/yolov8_stream_pool.dir
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/edit_cache.dir
+/home/orangepi/Downloads/yolov8_stream/build/CMakeFiles/rebuild_cache.dir
